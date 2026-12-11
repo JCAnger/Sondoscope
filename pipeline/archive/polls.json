@@ -1,5 +1,1336 @@
 [
  {
+  "institute": "OpinionWay",
+  "sponsor": "Les Echos et Radio Classique (Présitrack, vague 5)",
+  "fieldStart": "2026-12-08",
+  "fieldEnd": "2026-12-09",
+  "sampleSize": 944,
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2455",
+  "source": "Commission des sondages – notice n° 10424, OpinionWay pour Les Echos et Radio Classique (Présitrack, vague 5) (intentions de vote au 1er tour)",
+  "hypotheses": [
+   {
+    "id": "h1",
+    "label": "Hypothèse 1 : Attal et Philippe candidats (Riner « <1 % », noté 0,5 ; colonne « Publié » lue sur le tableau de la notice)",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 1
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 18
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 1
+     },
+     {
+      "candidateID": "tondelier",
+      "name": "Marine Tondelier",
+      "percent": 1
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 12
+     },
+     {
+      "candidateID": "villepin",
+      "name": "Dominique de Villepin",
+      "percent": 1
+     },
+     {
+      "candidateID": "attal",
+      "name": "Gabriel Attal",
+      "percent": 2
+     },
+     {
+      "candidateID": "philippe",
+      "name": "Édouard Philippe",
+      "percent": 7
+     },
+     {
+      "candidateID": "riner",
+      "name": "Teddy Riner",
+      "percent": 0.5
+     },
+     {
+      "candidateID": "retailleau",
+      "name": "Bruno Retailleau",
+      "percent": 3
+     },
+     {
+      "candidateID": "lisnard",
+      "name": "David Lisnard",
+      "percent": 16
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 1
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 3
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 34
+     }
+    ]
+   },
+   {
+    "id": "h2",
+    "label": "Hypothèse 2 : Philippe candidat du centre (Riner « <1 % », noté 0,5)",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 1
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 17
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 1
+     },
+     {
+      "candidateID": "tondelier",
+      "name": "Marine Tondelier",
+      "percent": 1
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 12
+     },
+     {
+      "candidateID": "villepin",
+      "name": "Dominique de Villepin",
+      "percent": 2
+     },
+     {
+      "candidateID": "philippe",
+      "name": "Édouard Philippe",
+      "percent": 9
+     },
+     {
+      "candidateID": "riner",
+      "name": "Teddy Riner",
+      "percent": 0.5
+     },
+     {
+      "candidateID": "retailleau",
+      "name": "Bruno Retailleau",
+      "percent": 3
+     },
+     {
+      "candidateID": "lisnard",
+      "name": "David Lisnard",
+      "percent": 16
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 1
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 3
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 34
+     }
+    ]
+   },
+   {
+    "id": "h3",
+    "label": "Hypothèse 3 : Philippe et Lisnard, sans Attal, Retailleau ni Tondelier (Riner « <1 % », noté 0,5)",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 1
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 18
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 2
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 12
+     },
+     {
+      "candidateID": "villepin",
+      "name": "Dominique de Villepin",
+      "percent": 2
+     },
+     {
+      "candidateID": "philippe",
+      "name": "Édouard Philippe",
+      "percent": 8
+     },
+     {
+      "candidateID": "riner",
+      "name": "Teddy Riner",
+      "percent": 0.5
+     },
+     {
+      "candidateID": "lisnard",
+      "name": "David Lisnard",
+      "percent": 18
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 1
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 3
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 35
+     }
+    ]
+   }
+  ],
+  "id": "opinionway-2026-12-08-2026-12-09-les-echos-et-radio-classique-presitrack-vague-5"
+ },
+ {
+  "institute": "Ifop-Fiducial",
+  "sponsor": "LCI et Sud Radio",
+  "fieldStart": "2026-12-07",
+  "fieldEnd": "2026-12-09",
+  "sampleSize": 1884,
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2454",
+  "source": "Commission des sondages – notice n° 10423, Ifop-Fiducial pour LCI et Sud Radio (intentions de vote au 1er tour)",
+  "hypotheses": [
+   {
+    "id": "h1",
+    "label": "Hypothèse offre élargie, avec Villepin, Polony et Riner (Arthaud « - »)",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 18
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 2
+     },
+     {
+      "candidateID": "tondelier",
+      "name": "Marine Tondelier",
+      "percent": 1.5
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 10
+     },
+     {
+      "candidateID": "attal",
+      "name": "Gabriel Attal",
+      "percent": 3
+     },
+     {
+      "candidateID": "philippe",
+      "name": "Édouard Philippe",
+      "percent": 7
+     },
+     {
+      "candidateID": "villepin",
+      "name": "Dominique de Villepin",
+      "percent": 1.5
+     },
+     {
+      "candidateID": "retailleau",
+      "name": "Bruno Retailleau",
+      "percent": 2
+     },
+     {
+      "candidateID": "lisnard",
+      "name": "David Lisnard",
+      "percent": 17
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 1.5
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 31
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 3
+     },
+     {
+      "candidateID": "polony",
+      "name": "Natacha Polony",
+      "percent": 1
+     },
+     {
+      "candidateID": "riner",
+      "name": "Teddy Riner",
+      "percent": 1.5
+     }
+    ]
+   },
+   {
+    "id": "h2",
+    "label": "Hypothèse avec quatre candidats de la droite et du centre : Attal, Philippe, Retailleau et Lisnard (sans Tondelier)",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 0.5
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 18.5
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 2
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 11
+     },
+     {
+      "candidateID": "attal",
+      "name": "Gabriel Attal",
+      "percent": 3
+     },
+     {
+      "candidateID": "philippe",
+      "name": "Édouard Philippe",
+      "percent": 7
+     },
+     {
+      "candidateID": "villepin",
+      "name": "Dominique de Villepin",
+      "percent": 2
+     },
+     {
+      "candidateID": "retailleau",
+      "name": "Bruno Retailleau",
+      "percent": 2
+     },
+     {
+      "candidateID": "lisnard",
+      "name": "David Lisnard",
+      "percent": 18
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 1
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 32
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 3
+     }
+    ]
+   },
+   {
+    "id": "h3",
+    "label": "Hypothèse Philippe et Lisnard (sans Tondelier)",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 0.5
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 18.5
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 2
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 12
+     },
+     {
+      "candidateID": "philippe",
+      "name": "Édouard Philippe",
+      "percent": 9
+     },
+     {
+      "candidateID": "villepin",
+      "name": "Dominique de Villepin",
+      "percent": 3
+     },
+     {
+      "candidateID": "lisnard",
+      "name": "David Lisnard",
+      "percent": 19
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 1
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 32
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 3
+     }
+    ]
+   },
+   {
+    "id": "h4",
+    "label": "Hypothèse Philippe candidat unique de la droite et du centre (sans Tondelier)",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 1
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 20
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 3.5
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 15.5
+     },
+     {
+      "candidateID": "philippe",
+      "name": "Édouard Philippe",
+      "percent": 17
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 3
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 35
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 5
+     }
+    ]
+   },
+   {
+    "id": "h5",
+    "label": "Hypothèse Lisnard candidat unique de la droite et du centre (sans Tondelier)",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 0.5
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 21
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 3
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 15
+     },
+     {
+      "candidateID": "lisnard",
+      "name": "David Lisnard",
+      "percent": 23
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 2
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 32
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 3.5
+     }
+    ]
+   }
+  ],
+  "id": "ifop-fiducial-2026-12-07-2026-12-09-lci-et-sud-radio"
+ },
+ {
+  "institute": "Toluna Harris Interactive",
+  "sponsor": "M6, RTL et L'Express (vague 11)",
+  "fieldStart": "2026-12-02",
+  "fieldEnd": "2026-12-03",
+  "sampleSize": 2103,
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2443",
+  "source": "Commission des sondages – notice n° 10414, Toluna Harris Interactive pour M6, RTL et L'Express (vague 11) (intentions de vote au 1er tour)",
+  "hypotheses": [
+   {
+    "id": "h1",
+    "label": "Hypothèse Attal, Philippe et Tondelier",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 1
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 17
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 1
+     },
+     {
+      "candidateID": "tondelier",
+      "name": "Marine Tondelier",
+      "percent": 1
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 9
+     },
+     {
+      "candidateID": "attal",
+      "name": "Gabriel Attal",
+      "percent": 5
+     },
+     {
+      "candidateID": "philippe",
+      "name": "Édouard Philippe",
+      "percent": 6
+     },
+     {
+      "candidateID": "villepin",
+      "name": "Dominique de Villepin",
+      "percent": 2
+     },
+     {
+      "candidateID": "lisnard",
+      "name": "David Lisnard",
+      "percent": 16
+     },
+     {
+      "candidateID": "retailleau",
+      "name": "Bruno Retailleau",
+      "percent": 4
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 1
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 31
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 5
+     },
+     {
+      "candidateID": "riner",
+      "name": "Teddy Riner",
+      "percent": 1
+     }
+    ]
+   },
+   {
+    "id": "h2",
+    "label": "Hypothèse Attal et Philippe, sans Tondelier",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 1
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 17
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 1
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 10
+     },
+     {
+      "candidateID": "attal",
+      "name": "Gabriel Attal",
+      "percent": 5
+     },
+     {
+      "candidateID": "philippe",
+      "name": "Édouard Philippe",
+      "percent": 6
+     },
+     {
+      "candidateID": "villepin",
+      "name": "Dominique de Villepin",
+      "percent": 2
+     },
+     {
+      "candidateID": "lisnard",
+      "name": "David Lisnard",
+      "percent": 16
+     },
+     {
+      "candidateID": "retailleau",
+      "name": "Bruno Retailleau",
+      "percent": 4
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 1
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 31
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 5
+     },
+     {
+      "candidateID": "riner",
+      "name": "Teddy Riner",
+      "percent": 1
+     }
+    ]
+   },
+   {
+    "id": "h3",
+    "label": "Hypothèse Philippe candidat unique du centre et Tondelier",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 1
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 18
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 1
+     },
+     {
+      "candidateID": "tondelier",
+      "name": "Marine Tondelier",
+      "percent": 1
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 10
+     },
+     {
+      "candidateID": "philippe",
+      "name": "Édouard Philippe",
+      "percent": 8
+     },
+     {
+      "candidateID": "villepin",
+      "name": "Dominique de Villepin",
+      "percent": 2
+     },
+     {
+      "candidateID": "lisnard",
+      "name": "David Lisnard",
+      "percent": 18
+     },
+     {
+      "candidateID": "retailleau",
+      "name": "Bruno Retailleau",
+      "percent": 3
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 1
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 32
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 4
+     },
+     {
+      "candidateID": "riner",
+      "name": "Teddy Riner",
+      "percent": 1
+     }
+    ]
+   },
+   {
+    "id": "h4",
+    "label": "Hypothèse Philippe candidat unique du centre, sans Tondelier",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 1
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 18
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 2
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 10
+     },
+     {
+      "candidateID": "philippe",
+      "name": "Édouard Philippe",
+      "percent": 8
+     },
+     {
+      "candidateID": "villepin",
+      "name": "Dominique de Villepin",
+      "percent": 2
+     },
+     {
+      "candidateID": "lisnard",
+      "name": "David Lisnard",
+      "percent": 17
+     },
+     {
+      "candidateID": "retailleau",
+      "name": "Bruno Retailleau",
+      "percent": 4
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 1
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 32
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 4
+     },
+     {
+      "candidateID": "riner",
+      "name": "Teddy Riner",
+      "percent": 1
+     }
+    ]
+   },
+   {
+    "id": "h5",
+    "label": "Hypothèse Attal candidat unique du centre et Tondelier",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 1
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 17
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 2
+     },
+     {
+      "candidateID": "tondelier",
+      "name": "Marine Tondelier",
+      "percent": 1
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 11
+     },
+     {
+      "candidateID": "attal",
+      "name": "Gabriel Attal",
+      "percent": 6
+     },
+     {
+      "candidateID": "villepin",
+      "name": "Dominique de Villepin",
+      "percent": 2
+     },
+     {
+      "candidateID": "lisnard",
+      "name": "David Lisnard",
+      "percent": 16
+     },
+     {
+      "candidateID": "retailleau",
+      "name": "Bruno Retailleau",
+      "percent": 5
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 1
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 33
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 4
+     },
+     {
+      "candidateID": "riner",
+      "name": "Teddy Riner",
+      "percent": 1
+     }
+    ]
+   },
+   {
+    "id": "h6",
+    "label": "Hypothèse Attal candidat unique du centre, sans Tondelier",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 1
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 18
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 2
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 11
+     },
+     {
+      "candidateID": "attal",
+      "name": "Gabriel Attal",
+      "percent": 6
+     },
+     {
+      "candidateID": "villepin",
+      "name": "Dominique de Villepin",
+      "percent": 2
+     },
+     {
+      "candidateID": "lisnard",
+      "name": "David Lisnard",
+      "percent": 17
+     },
+     {
+      "candidateID": "retailleau",
+      "name": "Bruno Retailleau",
+      "percent": 4
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 1
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 33
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 4
+     },
+     {
+      "candidateID": "riner",
+      "name": "Teddy Riner",
+      "percent": 1
+     }
+    ]
+   }
+  ],
+  "id": "toluna-harris-interactive-2026-12-02-2026-12-03-m6-rtl-et-l-express-vague-11"
+ },
+ {
+  "institute": "Ipsos bva",
+  "sponsor": "Le Monde, CEVIPOF, Fondation Jean-Jaurès, Institut Montaigne (Enquête électorale française, vague 4)",
+  "fieldStart": "2026-11-26",
+  "fieldEnd": "2026-12-03",
+  "sampleSize": 12490,
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2444",
+  "source": "Commission des sondages – notice n° 10415, Ipsos bva pour Le Monde, CEVIPOF, Fondation Jean-Jaurès, Institut Montaigne (Enquête électorale française, vague 4) (intentions de vote au 1er tour)",
+  "hypotheses": [
+   {
+    "id": "h1",
+    "label": "Hypothèse Attal, Philippe, Retailleau et Lisnard",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 0.5
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 17.5
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 2
+     },
+     {
+      "candidateID": "tondelier",
+      "name": "Marine Tondelier",
+      "percent": 2.5
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 11
+     },
+     {
+      "candidateID": "polony",
+      "name": "Natacha Polony",
+      "percent": 1
+     },
+     {
+      "candidateID": "riner",
+      "name": "Teddy Riner",
+      "percent": 1.5
+     },
+     {
+      "candidateID": "villepin",
+      "name": "Dominique de Villepin",
+      "percent": 2.5
+     },
+     {
+      "candidateID": "attal",
+      "name": "Gabriel Attal",
+      "percent": 3
+     },
+     {
+      "candidateID": "philippe",
+      "name": "Édouard Philippe",
+      "percent": 7.5
+     },
+     {
+      "candidateID": "retailleau",
+      "name": "Bruno Retailleau",
+      "percent": 3
+     },
+     {
+      "candidateID": "lisnard",
+      "name": "David Lisnard",
+      "percent": 13.5
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 2
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 29.5
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 3
+     }
+    ]
+   },
+   {
+    "id": "h2",
+    "label": "Hypothèse Philippe et Lisnard",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 0.5
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 17.5
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 2
+     },
+     {
+      "candidateID": "tondelier",
+      "name": "Marine Tondelier",
+      "percent": 3
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 12
+     },
+     {
+      "candidateID": "riner",
+      "name": "Teddy Riner",
+      "percent": 2
+     },
+     {
+      "candidateID": "villepin",
+      "name": "Dominique de Villepin",
+      "percent": 3
+     },
+     {
+      "candidateID": "philippe",
+      "name": "Édouard Philippe",
+      "percent": 9.5
+     },
+     {
+      "candidateID": "lisnard",
+      "name": "David Lisnard",
+      "percent": 15.5
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 2
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 30
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 3
+     }
+    ]
+   },
+   {
+    "id": "h3",
+    "label": "Hypothèse Attal et Lisnard",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 0.5
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 17.5
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 2
+     },
+     {
+      "candidateID": "tondelier",
+      "name": "Marine Tondelier",
+      "percent": 3
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 13
+     },
+     {
+      "candidateID": "riner",
+      "name": "Teddy Riner",
+      "percent": 2
+     },
+     {
+      "candidateID": "villepin",
+      "name": "Dominique de Villepin",
+      "percent": 3.5
+     },
+     {
+      "candidateID": "attal",
+      "name": "Gabriel Attal",
+      "percent": 6
+     },
+     {
+      "candidateID": "lisnard",
+      "name": "David Lisnard",
+      "percent": 17
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 2
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 30.5
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 3
+     }
+    ]
+   },
+   {
+    "id": "h4",
+    "label": "Hypothèse Philippe et Retailleau",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 0.5
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 17.5
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 2
+     },
+     {
+      "candidateID": "tondelier",
+      "name": "Marine Tondelier",
+      "percent": 3
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 13
+     },
+     {
+      "candidateID": "riner",
+      "name": "Teddy Riner",
+      "percent": 2.5
+     },
+     {
+      "candidateID": "villepin",
+      "name": "Dominique de Villepin",
+      "percent": 3.5
+     },
+     {
+      "candidateID": "philippe",
+      "name": "Édouard Philippe",
+      "percent": 12
+     },
+     {
+      "candidateID": "retailleau",
+      "name": "Bruno Retailleau",
+      "percent": 7
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 2
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 33.5
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 3.5
+     }
+    ]
+   },
+   {
+    "id": "h5",
+    "label": "Hypothèse Attal et Retailleau",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 0.5
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 17.5
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 2
+     },
+     {
+      "candidateID": "tondelier",
+      "name": "Marine Tondelier",
+      "percent": 3
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 14
+     },
+     {
+      "candidateID": "riner",
+      "name": "Teddy Riner",
+      "percent": 3
+     },
+     {
+      "candidateID": "villepin",
+      "name": "Dominique de Villepin",
+      "percent": 4
+     },
+     {
+      "candidateID": "attal",
+      "name": "Gabriel Attal",
+      "percent": 7.5
+     },
+     {
+      "candidateID": "retailleau",
+      "name": "Bruno Retailleau",
+      "percent": 9
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 2
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 34
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 3.5
+     }
+    ]
+   }
+  ],
+  "id": "ipsos-bva-2026-11-26-2026-12-03-le-monde-cevipof-fondation-jean-jaures-institut-montaigne-enquete-electorale-francaise-vague-4"
+ },
+ {
   "institute": "Ifop-Fiducial",
   "sponsor": "LCI, Le Figaro et Sud Radio (baromètre)",
   "fieldStart": "2026-11-27",
