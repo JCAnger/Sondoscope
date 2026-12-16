@@ -1,11 +1,387 @@
 [
  {
   "institute": "OpinionWay",
+  "sponsor": "CNews",
+  "fieldStart": "2026-12-14",
+  "fieldEnd": "2026-12-15",
+  "sampleSize": 1001,
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/add/2462",
+  "source": "Commission des sondages – notice n° 10433, OpinionWay pour CNews (intentions de vote au 1er tour)",
+  "hypotheses": [
+   {
+    "id": "h1",
+    "label": "Hypothèse unique : Attal, Philippe, Retailleau et Lisnard candidats, sans Tondelier (Arthaud « <1 % », noté 0,5 ; colonne « Publié » lue sur le tableau de la notice)",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 0.5
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 19
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 1
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 12
+     },
+     {
+      "candidateID": "villepin",
+      "name": "Dominique de Villepin",
+      "percent": 2
+     },
+     {
+      "candidateID": "attal",
+      "name": "Gabriel Attal",
+      "percent": 2
+     },
+     {
+      "candidateID": "philippe",
+      "name": "Édouard Philippe",
+      "percent": 7
+     },
+     {
+      "candidateID": "riner",
+      "name": "Teddy Riner",
+      "percent": 1
+     },
+     {
+      "candidateID": "retailleau",
+      "name": "Bruno Retailleau",
+      "percent": 3
+     },
+     {
+      "candidateID": "lisnard",
+      "name": "David Lisnard",
+      "percent": 18
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 1
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 2
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 32
+     }
+    ]
+   }
+  ],
+  "id": "opinionway-2026-12-14-2026-12-15-cnews"
+ },
+ {
+  "institute": "Elabe",
+  "sponsor": "BFMTV et La Tribune Dimanche",
+  "fieldStart": "2026-12-10",
+  "fieldEnd": "2026-12-11",
+  "sampleSize": 1420,
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/add/2459",
+  "source": "Commission des sondages – notice n° 10430, Elabe pour BFMTV et La Tribune Dimanche (intentions de vote au 1er tour)",
+  "hypotheses": [
+   {
+    "id": "h1",
+    "label": "Hypothèse 1 : quinze noms testés, dont Tondelier, Polony, Riner, Villepin, Attal, Philippe, Retailleau et Lisnard",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 1
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 1.5
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 17
+     },
+     {
+      "candidateID": "tondelier",
+      "name": "Marine Tondelier",
+      "percent": 1.5
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 11.5
+     },
+     {
+      "candidateID": "polony",
+      "name": "Natacha Polony",
+      "percent": 1.5
+     },
+     {
+      "candidateID": "riner",
+      "name": "Teddy Riner",
+      "percent": 1.5
+     },
+     {
+      "candidateID": "villepin",
+      "name": "Dominique de Villepin",
+      "percent": 2
+     },
+     {
+      "candidateID": "attal",
+      "name": "Gabriel Attal",
+      "percent": 3
+     },
+     {
+      "candidateID": "philippe",
+      "name": "Édouard Philippe",
+      "percent": 6.5
+     },
+     {
+      "candidateID": "retailleau",
+      "name": "Bruno Retailleau",
+      "percent": 2.5
+     },
+     {
+      "candidateID": "lisnard",
+      "name": "David Lisnard",
+      "percent": 14.5
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 3
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 30
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 3
+     }
+    ]
+   },
+   {
+    "id": "h2",
+    "label": "Hypothèse 2 : Glucksmann, Philippe et Lisnard",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 1.5
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 2
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 18.5
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 13
+     },
+     {
+      "candidateID": "philippe",
+      "name": "Édouard Philippe",
+      "percent": 9.5
+     },
+     {
+      "candidateID": "lisnard",
+      "name": "David Lisnard",
+      "percent": 18
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 3
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 31
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 3.5
+     }
+    ]
+   },
+   {
+    "id": "h3",
+    "label": "Hypothèse 3 : Hollande, Philippe et Lisnard",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 1
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 3
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 20
+     },
+     {
+      "candidateID": "hollande",
+      "name": "François Hollande",
+      "percent": 8
+     },
+     {
+      "candidateID": "philippe",
+      "name": "Édouard Philippe",
+      "percent": 10.5
+     },
+     {
+      "candidateID": "lisnard",
+      "name": "David Lisnard",
+      "percent": 19.5
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 3
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 32
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 3
+     }
+    ]
+   },
+   {
+    "id": "h4",
+    "label": "Hypothèse 4 : Glucksmann et Lisnard, sans Philippe",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 1
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 2.5
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 19
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 17
+     },
+     {
+      "candidateID": "lisnard",
+      "name": "David Lisnard",
+      "percent": 21
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 3.5
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 33
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 3
+     }
+    ]
+   },
+   {
+    "id": "h5",
+    "label": "Hypothèse 5 : Glucksmann et Philippe, sans Lisnard",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 1
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 3
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 19
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 15.5
+     },
+     {
+      "candidateID": "philippe",
+      "name": "Édouard Philippe",
+      "percent": 15.5
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 3.5
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 38.5
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 4
+     }
+    ]
+   }
+  ],
+  "id": "elabe-2026-12-10-2026-12-11-bfmtv-et-la-tribune-dimanche"
+ },
+ {
+  "institute": "OpinionWay",
   "sponsor": "Les Echos et Radio Classique (Présitrack, vague 5)",
   "fieldStart": "2026-12-08",
   "fieldEnd": "2026-12-09",
   "sampleSize": 944,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2455",
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/add/2455",
   "source": "Commission des sondages – notice n° 10424, OpinionWay pour Les Echos et Radio Classique (Présitrack, vague 5) (intentions de vote au 1er tour)",
   "hypotheses": [
    {
@@ -228,7 +604,7 @@
   "fieldStart": "2026-12-07",
   "fieldEnd": "2026-12-09",
   "sampleSize": 1884,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2454",
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/add/2454",
   "source": "Commission des sondages – notice n° 10423, Ifop-Fiducial pour LCI et Sud Radio (intentions de vote au 1er tour)",
   "hypotheses": [
    {
@@ -535,7 +911,7 @@
   "fieldStart": "2026-12-02",
   "fieldEnd": "2026-12-03",
   "sampleSize": 2103,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2443",
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/add/2443",
   "source": "Commission des sondages – notice n° 10414, Toluna Harris Interactive pour M6, RTL et L'Express (vague 11) (intentions de vote au 1er tour)",
   "hypotheses": [
    {
@@ -969,12 +1345,200 @@
   "id": "toluna-harris-interactive-2026-12-02-2026-12-03-m6-rtl-et-l-express-vague-11"
  },
  {
+  "institute": "Odoxa",
+  "sponsor": "Public Sénat, la presse régionale et Le Nouvel Obs",
+  "fieldStart": "2026-12-02",
+  "fieldEnd": "2026-12-03",
+  "sampleSize": 1202,
+  "noticeURL": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+  "source": "Commission des sondages – notice n° 10419, Odoxa pour Public Sénat, la presse régionale et Le Nouvel Obs (intentions de vote au 1er tour ; la notice ne reproduit pas les résultats : lien vers le rapport publié par Odoxa)",
+  "hypotheses": [
+   {
+    "id": "h1",
+    "label": "Hypothèse 1 : Philippe et Lisnard candidats (rapport, p. 12)",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 0.5
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 1
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 19.5
+     },
+     {
+      "candidateID": "tondelier",
+      "name": "Marine Tondelier",
+      "percent": 2
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 11.5
+     },
+     {
+      "candidateID": "philippe",
+      "name": "Édouard Philippe",
+      "percent": 9
+     },
+     {
+      "candidateID": "lisnard",
+      "name": "David Lisnard",
+      "percent": 17.5
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 2
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 30.5
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 3.5
+     },
+     {
+      "candidateID": "riner",
+      "name": "Teddy Riner",
+      "percent": 3
+     }
+    ]
+   },
+   {
+    "id": "h2",
+    "label": "Hypothèse 2 : Philippe seul candidat de la droite et du centre (rapport, p. 16)",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 1
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 1
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 21
+     },
+     {
+      "candidateID": "tondelier",
+      "name": "Marine Tondelier",
+      "percent": 1.5
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 13
+     },
+     {
+      "candidateID": "philippe",
+      "name": "Édouard Philippe",
+      "percent": 15.5
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 2
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 37
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 5
+     },
+     {
+      "candidateID": "riner",
+      "name": "Teddy Riner",
+      "percent": 3
+     }
+    ]
+   },
+   {
+    "id": "h3",
+    "label": "Hypothèse 3 : Lisnard seul candidat de la droite et du centre (rapport, p. 18)",
+    "round": 1,
+    "scores": [
+     {
+      "candidateID": "arthaud",
+      "name": "Nathalie Arthaud",
+      "percent": 1
+     },
+     {
+      "candidateID": "roussel",
+      "name": "Fabien Roussel",
+      "percent": 1
+     },
+     {
+      "candidateID": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "percent": 21
+     },
+     {
+      "candidateID": "tondelier",
+      "name": "Marine Tondelier",
+      "percent": 1.5
+     },
+     {
+      "candidateID": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "percent": 14
+     },
+     {
+      "candidateID": "lisnard",
+      "name": "David Lisnard",
+      "percent": 20
+     },
+     {
+      "candidateID": "dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "percent": 2
+     },
+     {
+      "candidateID": "le-pen",
+      "name": "Marine Le Pen",
+      "percent": 31.5
+     },
+     {
+      "candidateID": "zemmour",
+      "name": "Éric Zemmour",
+      "percent": 4.5
+     },
+     {
+      "candidateID": "riner",
+      "name": "Teddy Riner",
+      "percent": 3.5
+     }
+    ]
+   }
+  ],
+  "id": "odoxa-2026-12-02-2026-12-03-public-senat-la-presse-regionale-et-le-nouvel-obs"
+ },
+ {
   "institute": "Ipsos bva",
   "sponsor": "Le Monde, CEVIPOF, Fondation Jean-Jaurès, Institut Montaigne (Enquête électorale française, vague 4)",
   "fieldStart": "2026-11-26",
   "fieldEnd": "2026-12-03",
   "sampleSize": 12490,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2444",
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/add/2444",
   "source": "Commission des sondages – notice n° 10415, Ipsos bva pour Le Monde, CEVIPOF, Fondation Jean-Jaurès, Institut Montaigne (Enquête électorale française, vague 4) (intentions de vote au 1er tour)",
   "hypotheses": [
    {
@@ -1336,7 +1900,7 @@
   "fieldStart": "2026-11-27",
   "fieldEnd": "2026-11-30",
   "sampleSize": 1694,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2431",
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/add/2431",
   "source": "Commission des sondages – notice n° 10405, Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (baromètre) (intentions de vote au 1er tour)",
   "hypotheses": [
    {
@@ -1752,7 +2316,7 @@
   "fieldStart": "2026-11-25",
   "fieldEnd": "2026-11-26",
   "sampleSize": 912,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2432",
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/add/2432",
   "source": "Commission des sondages – notice n° 10406, OpinionWay pour RCF et La Vie (baromètre, vague 1 ; même échantillon que l'enquête pour CNews) (intentions de vote au 1er tour)",
   "hypotheses": [
    {
@@ -1841,7 +2405,7 @@
   "fieldStart": "2026-11-25",
   "fieldEnd": "2026-11-26",
   "sampleSize": 912,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2424",
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/add/2424",
   "source": "Commission des sondages – notice n° 10400, OpinionWay pour CNews (intentions de vote au 1er tour)",
   "hypotheses": [
    {
@@ -1935,7 +2499,7 @@
   "fieldStart": "2026-11-24",
   "fieldEnd": "2026-11-26",
   "sampleSize": 1534,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2430",
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/add/2430",
   "source": "Commission des sondages – notice n° 10404, Cluster17 pour Politico (intentions de vote au 1er tour)",
   "hypotheses": [
    {
@@ -2267,7 +2831,7 @@
   "fieldStart": "2026-11-18",
   "fieldEnd": "2026-11-19",
   "sampleSize": 2088,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2417",
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/add/2417",
   "source": "Commission des sondages – notice n° 10393, Toluna Harris Interactive pour M6, RTL et L'Express (vague 10) (intentions de vote au 1er tour)",
   "hypotheses": [
    {
@@ -2500,7 +3064,7 @@
   "fieldStart": "2026-11-12",
   "fieldEnd": "2026-11-17",
   "sampleSize": 952,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2410",
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/add/2410",
   "source": "Commission des sondages – notice n° 10382, YouGov pour Le HuffPost (intentions de vote au 1er tour)",
   "hypotheses": [
    {
@@ -2750,7 +3314,7 @@
   "fieldStart": "2026-11-13",
   "fieldEnd": "2026-11-16",
   "sampleSize": 1690,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2406",
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/add/2406",
   "source": "Commission des sondages – notice n° 10384, Ifop-Fiducial pour TF1-LCI, Le Figaro et Sud Radio (baromètre) (intentions de vote au 1er tour)",
   "hypotheses": [
    {
@@ -3087,7 +3651,7 @@
   "fieldStart": "2026-11-12",
   "fieldEnd": "2026-11-13",
   "sampleSize": 1391,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2402",
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/add/2402",
   "source": "Commission des sondages – notice n° 10375, Elabe pour BFMTV et La Tribune Dimanche (intentions de vote au 1er tour)",
   "hypotheses": [
    {
@@ -3481,7 +4045,7 @@
   "fieldStart": "2026-11-10",
   "fieldEnd": "2026-11-12",
   "sampleSize": 964,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2393",
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/add/2393",
   "source": "Commission des sondages – notice n° 10371, OpinionWay pour CNews (intentions de vote au 1er tour)",
   "hypotheses": [
    {
@@ -3642,7 +4206,7 @@
   "fieldStart": "2026-11-09",
   "fieldEnd": "2026-11-10",
   "sampleSize": 982,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2396",
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/add/2396",
   "source": "Commission des sondages – notice n° 10372, OpinionWay pour Les Echos et Radio Classique (Présitrack, vague 4) (intentions de vote au 1er tour)",
   "hypotheses": [
    {
@@ -3845,7 +4409,7 @@
   "fieldStart": "2026-11-09",
   "fieldEnd": "2026-11-10",
   "sampleSize": 1164,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2387",
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/add/2387",
   "source": "Commission des sondages – notice n° 10368, Cluster17 pour Politico (intentions de vote au 1er tour)",
   "hypotheses": [
    {
@@ -4140,7 +4704,7 @@
   "fieldStart": "2026-11-03",
   "fieldEnd": "2026-11-05",
   "sampleSize": 2101,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2381",
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/add/2381",
   "source": "Commission des sondages – notice n° 10362, Toluna Harris Interactive pour M6 et RTL (intentions de vote au 1er tour)",
   "hypotheses": [
    {
@@ -4462,7 +5026,7 @@
   "fieldStart": "2026-11-02",
   "fieldEnd": "2026-11-04",
   "sampleSize": 1834,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2416",
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/add/2416",
   "source": "Commission des sondages – notice n° 10392, Ifop-Fiducial pour Sud Radio (hypothèses de candidat unique de la droite et du centre) (intentions de vote au 1er tour)",
   "hypotheses": [
    {
@@ -4682,7 +5246,7 @@
   "fieldStart": "2026-10-27",
   "fieldEnd": "2026-10-29",
   "sampleSize": 1501,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2376",
+  "noticeURL": "https://www.commission-des-sondages.fr/notices/add/2376",
   "source": "Commission des sondages – notice n° 10351, Ifop pour LCI (intentions de vote au 1er tour)",
   "hypotheses": [
    {
@@ -4937,7 +5501,7 @@
   "fieldStart": "2026-10-21",
   "fieldEnd": "2026-10-22",
   "sampleSize": 1500,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf",
+  "noticeURL": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf",
   "source": "Commission des sondages – notice Ipsos bva pour Le Parisien",
   "hypotheses": [
    {
@@ -5187,7 +5751,7 @@
   "fieldStart": "2026-10-19",
   "fieldEnd": "2026-10-22",
   "sampleSize": 2817,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf",
+  "noticeURL": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf",
   "source": "Commission des sondages – notice Cluster17 pour Politico",
   "hypotheses": [
    {
@@ -5375,7 +5939,7 @@
   "fieldStart": "2026-10-19",
   "fieldEnd": "2026-10-21",
   "sampleSize": 2094,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
+  "noticeURL": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
   "source": "Commission des sondages – notice Toluna Harris Interactive pour M6 et RTL",
   "hypotheses": [
    {
@@ -5697,7 +6261,7 @@
   "fieldStart": "2026-10-17",
   "fieldEnd": "2026-10-19",
   "sampleSize": 1928,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
+  "noticeURL": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
   "source": "Commission des sondages – notice Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (baromètre, vague 7)",
   "hypotheses": [
    {
@@ -6118,7 +6682,7 @@
   "fieldStart": "2026-10-12",
   "fieldEnd": "2026-10-15",
   "sampleSize": 976,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
+  "noticeURL": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
   "source": "Commission des sondages – notice YouGov pour Le HuffPost",
   "hypotheses": [
    {
@@ -6440,7 +7004,7 @@
   "fieldStart": "2026-10-13",
   "fieldEnd": "2026-10-14",
   "sampleSize": 978,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10318-pres-presitrack-v3-opinionway-15-octobre.pdf",
+  "noticeURL": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10318-pres-presitrack-v3-opinionway-15-octobre.pdf",
   "source": "Commission des sondages – notice OpinionWay pour Les Echos et Radio Classique (Présitrack, vague 3)",
   "hypotheses": [
    {
@@ -6628,7 +7192,7 @@
   "fieldStart": "2026-10-13",
   "fieldEnd": "2026-10-14",
   "sampleSize": 978,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf",
+  "noticeURL": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf",
   "source": "Commission des sondages – notice OpinionWay pour CNews",
   "hypotheses": [
    {
@@ -6712,7 +7276,7 @@
   "fieldStart": "2026-10-12",
   "fieldEnd": "2026-10-14",
   "sampleSize": 1390,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10314-pres-climat-politique-post-primaire-ps-pp-ifop-lci-14-octobre.pdf",
+  "noticeURL": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10314-pres-climat-politique-post-primaire-ps-pp-ifop-lci-14-octobre.pdf",
   "source": "Commission des sondages – notice Ifop-Fiducial pour LCI et Sud Radio",
   "hypotheses": [
    {
@@ -6967,7 +7531,7 @@
   "fieldStart": "2026-10-05",
   "fieldEnd": "2026-10-08",
   "sampleSize": 2004,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
+  "noticeURL": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
   "source": "Commission des sondages – notice Toluna Harris Interactive pour M6 et RTL",
   "hypotheses": [
    {
@@ -7269,7 +7833,7 @@
   "fieldStart": "2026-09-25",
   "fieldEnd": "2026-09-29",
   "sampleSize": 1393,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
+  "noticeURL": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
   "source": "Commission des sondages – notice Ifop baromètre de l'élection présidentielle vague 6",
   "hypotheses": [
    {
@@ -7876,7 +8440,7 @@
   "fieldStart": "2026-09-17",
   "fieldEnd": "2026-09-21",
   "sampleSize": 1008,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
+  "noticeURL": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
   "source": "Commission des sondages – notice YouGov pour Le HuffPost",
   "hypotheses": [
    {
@@ -8270,7 +8834,7 @@
   "fieldStart": "2026-09-15",
   "fieldEnd": "2026-09-16",
   "sampleSize": 1943,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10273-pres-iv-cluster17-politico-24-septembre.pdf",
+  "noticeURL": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10273-pres-iv-cluster17-politico-24-septembre.pdf",
   "source": "Commission des sondages – notice Cluster17 pour Politico",
   "hypotheses": [
    {
@@ -8453,7 +9017,7 @@
   "fieldStart": "2026-09-08",
   "fieldEnd": "2026-09-10",
   "sampleSize": 2052,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
+  "noticeURL": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
   "source": "Commission des sondages – notice Toluna Harris Interactive pour M6 et RTL",
   "hypotheses": [
    {
@@ -8755,7 +9319,7 @@
   "fieldStart": "2026-09-09",
   "fieldEnd": "2026-09-10",
   "sampleSize": 1001,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf",
+  "noticeURL": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf",
   "source": "Commission des sondages – notice OpinionWay pour CNews",
   "hypotheses": [
    {
@@ -8983,7 +9547,7 @@
   "fieldStart": "2026-09-08",
   "fieldEnd": "2026-09-09",
   "sampleSize": 1001,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10259-pres-presitrack-v2-opinionway-les-echos-10-septembre.pdf",
+  "noticeURL": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10259-pres-presitrack-v2-opinionway-les-echos-10-septembre.pdf",
   "source": "Commission des sondages – notice OpinionWay Présitrack pour Les Echos",
   "hypotheses": [
    {
@@ -9171,7 +9735,7 @@
   "fieldStart": "2026-09-03",
   "fieldEnd": "2026-09-09",
   "sampleSize": 13060,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf",
+  "noticeURL": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf",
   "source": "Commission des sondages – notice Ipsos bva Enquête électorale (Le Monde)",
   "hypotheses": [
    {
@@ -9535,7 +10099,7 @@
   "fieldStart": "2026-09-02",
   "fieldEnd": "2026-09-04",
   "sampleSize": 1034,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10264-pres-opinionway-facebook-15-septembre.pdf",
+  "noticeURL": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10264-pres-opinionway-facebook-15-septembre.pdf",
   "source": "Commission des sondages – notice OpinionWay pour Sébastien Bonnal",
   "hypotheses": [
    {
@@ -9609,7 +10173,7 @@
   "fieldStart": "2026-09-02",
   "fieldEnd": "2026-09-03",
   "sampleSize": 1003,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf",
+  "noticeURL": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf",
   "source": "Commission des sondages – notice OpinionWay pour le JDD",
   "hypotheses": [
    {
@@ -9782,7 +10346,7 @@
   "fieldStart": "2026-08-31",
   "fieldEnd": "2026-09-02",
   "sampleSize": 1500,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf",
+  "noticeURL": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf",
   "source": "Commission des sondages – notice Ipsos bva pour Le Parisien",
   "hypotheses": [
    {
@@ -10146,7 +10710,7 @@
   "fieldStart": "2026-08-31",
   "fieldEnd": "2026-09-01",
   "sampleSize": 1711,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10251-pres-iv-cluster-17-le-point-5-septembre.pdf",
+  "noticeURL": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10251-pres-iv-cluster-17-le-point-5-septembre.pdf",
   "source": "Commission des sondages – notice Cluster17 pour Le Point",
   "hypotheses": [
    {
@@ -10349,7 +10913,7 @@
   "fieldStart": "2026-08-26",
   "fieldEnd": "2026-08-28",
   "sampleSize": 1501,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/files/notices/2026/aout/10245-pres-iv-elabe-29-aout.pdf",
+  "noticeURL": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10245-pres-iv-elabe-29-aout.pdf",
   "source": "Commission des sondages – notice Elabe",
   "hypotheses": [
    {
@@ -10728,7 +11292,7 @@
   "fieldStart": "2026-08-24",
   "fieldEnd": "2026-08-25",
   "sampleSize": 1598,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf",
+  "noticeURL": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf",
   "source": "Commission des sondages – notice Ifop baromètre de l'élection présidentielle vague 5",
   "hypotheses": [
    {
@@ -11114,7 +11678,7 @@
   "fieldStart": "2026-08-18",
   "fieldEnd": "2026-08-19",
   "sampleSize": 1764,
-  "noticeURL": "https://www.commission-des-sondages.fr/notices/files/notices/2026/aout/10239-pres-toluna-harris-interactive-rtl-24-aout.pdf",
+  "noticeURL": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10239-pres-toluna-harris-interactive-rtl-24-aout.pdf",
   "source": "Commission des sondages – notice Toluna Harris Interactive pour M6 et RTL",
   "hypotheses": [
    {
